@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MyCellome — apps for reading biological data</title>
-<meta name="description" content="Free apps from MyCellome that open public biological data in the browser, with nothing to install. Protein Studio: any protein in UniProt along its sequence, with AlphaFold's confidence and AlphaMissense's predicted effect of every substitution.">
+<meta name="description" content="Free apps from MyCellome that open public biological data in the browser, with nothing to install. Protein Studio: any protein in UniProt along its sequence, with AlphaFold's confidence and AlphaMissense's predicted effect of every substitution. Sequence Studio: any DNA record in GenBank or RefSeq along its bases, with its six-frame translation, restriction sites and GC content.">
 <meta name="color-scheme" content="light dark">
 <meta property="og:title" content="MyCellome — apps for reading biological data">
-<meta property="og:description" content="Protein Studio: any protein in UniProt along its sequence — domains, variants, AlphaFold's confidence and AlphaMissense — zoomable to single residues, in the browser.">
+<meta property="og:description" content="Protein Studio and Sequence Studio: a protein along its residues, a DNA record along its bases — zoomable from the whole to single letters, in the browser.">
 <meta property="og:image" content="https://mycellome.github.io/img/protein-studio-og.jpg">
 <meta property="og:url" content="https://mycellome.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -74,6 +74,7 @@
 
   /* an app: its picture and what it does */
   .app { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; box-shadow: var(--shadow); }
+  .app + .app { margin-top: 28px; }
   .app .shot { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #f7f7f5; }
   .app .shot img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: left top; }
   .app .body { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 10px 44px; padding: 22px 8px 4px; }
@@ -175,6 +176,39 @@
           <p class="note">Data from UniProt and the AlphaFold Protein Structure Database (Google DeepMind and EMBL-EBI),
             CC BY 4.0. Confidence and AlphaMissense scores are predictions, not validated for clinical use.
             <a href="https://github.com/mycellome/rx-protein-studio">Repository and licence</a>.</p>
+        </div></div>
+      </article>
+
+      <article class="app">
+        <a class="shot" href="rx-sequence-studio/?id=NC_045512.2" aria-label="Open SARS-CoV-2 in Sequence Studio">
+          <img src="img/sequence-studio.webp" width="1440" height="900" loading="lazy"
+               alt="Sequence Studio showing the SARS-CoV-2 genome: genes and coding sequences under a base ruler, the polyprotein's mature peptides, stem-loops, the six-frame translation, restriction sites and GC content, with the spike's card open on its protein.">
+        </a>
+        <div class="body"><div>
+          <h3>Sequence Studio</h3>
+          <p class="sub">Any DNA record, along its bases, down to single letters.</p>
+          <p>Open a GenBank or RefSeq record by its accession, or find one by words, and its features line up under one
+            base ruler: a virus, a plasmid, a phage, a mitochondrion, a bacterial genome. Zoom from the whole record to
+            the bases.</p>
+          <ul>
+            <li><b>The record's features</b>: genes, coding sequences, peptides, RNAs, regulatory elements and repeats,
+              on their strands.</li>
+            <li><b>Computed in the page</b>: both strands, the six-frame translation with its open reading frames in the
+              record's genetic code, restriction sites and GC content.</li>
+            <li>Click a coding sequence for its protein and open it in Protein Studio. Drop your own GenBank or FASTA file
+              on the page: it stays in your browser.</li>
+          </ul>
+        </div><div class="side">
+          <div class="actions">
+            <a class="btn primary" href="rx-sequence-studio/">Open Sequence Studio →</a>
+            <a class="btn" href="rx-sequence-studio/?id=NC_045512.2#21563-25384">The SARS-CoV-2 spike</a>
+            <a class="btn" href="rx-sequence-studio/?id=J01749.1">pBR322</a>
+            <a class="btn" href="rx-sequence-studio/?id=NC_012920.1">Human mitochondrion</a>
+          </div>
+          <div class="tags"><span>GenBank</span><span>RefSeq</span><span>Six frames</span><span>Restriction sites</span><span>Your own files</span><span>SVG figures</span></div>
+          <p class="note">Records from NCBI's GenBank and RefSeq, read from NCBI by the page; NCBI places no restrictions
+            on their use, though some submitters may claim rights in their records. Protein entries from UniProt,
+            CC BY 4.0. <a href="https://github.com/mycellome/rx-sequence-studio">Repository and licence</a>.</p>
         </div></div>
       </article>
     </div>
