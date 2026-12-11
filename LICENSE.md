@@ -17,5 +17,7 @@ The pictures show data that keeps its own terms:
 - **The published work's pictures** — [10x Genomics](https://www.10xgenomics.com/datasets) public datasets (PBMC 3k;
   non-small-cell lung cancer; a human lymph node, Xenium Prime 5K; CC BY 4.0) and
   [WikiPathways](https://www.wikipathways.org/) (CC0).
+- **The gastruloids' picture** — seqFISH data of Triandafillou et al., *eLife* 2026, from the authors' deposit on
+  Zenodo ([doi:10.5281/zenodo.22233771](https://doi.org/10.5281/zenodo.22233771); CC BY 4.0).
 - **Fonts** — Alegreya and Alegreya Sans (Juan Pablo del Peral, Huerta Tipográfica), SIL Open Font License, loaded from
   Google Fonts; not in this repository.
